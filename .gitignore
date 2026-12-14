@@ -1,0 +1,10 @@
+# material bruto e notas internas (não vão para o site)
+_ig/
+_originais/
+_thumbs/
+.claude/
+MIDIAS-PEDIDO.md
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
